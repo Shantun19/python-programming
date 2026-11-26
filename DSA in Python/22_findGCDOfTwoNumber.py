@@ -11,10 +11,12 @@ def getGCD(num1 , num2):
 
 def getGCDUsingEuclidean(num1 , num2):
     # base condition
+    # if num1 become then all the positive interger will divides 0 then gcd is num2 same vice versa.
     if num1 == 0:
         return num2
     if num2 == 0:
         return num1
+    # if both the numbers are same then the gcd will be any of one number ex - gcd(36,36) is 36 because 36 is the larget no. that divides num1 and num2.
     if num1 == num2:
         return num1
     if num1 > num2:
