@@ -11,7 +11,7 @@ def getGCD(num1 , num2):
 
 def getGCDUsingEuclidean(num1 , num2):
     # base condition
-    # if num1 become then all the positive interger will divides 0 then gcd is num2 same vice versa.
+    # if num1 become 0 then all the positive interger will divides 0 then gcd is num2 same vice versa.
     if num1 == 0:
         return num2
     if num2 == 0:
